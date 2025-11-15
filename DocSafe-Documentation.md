@@ -68,3 +68,17 @@ Los actores principales del sistema son el Personal Administrativo y el Usuario 
 
 # 5. Diagramas de secuencia
 
+## Secuencia para la Generación de Boletas
+
+Actor | Acción
+-- | --
+Personal Adm. | Inicia la emisión de la boleta mediante la interfaz de administración.
+Sistema | Acepta la solicitud y busca los datos académicos requeridos en la base de datos.
+Sistema | Genera el documento PDF de la boleta.
+Sistema | Calcula un código Hash para verificar la integridad del documento.
+Sistema | Genera el Código QR incrustando el Hash o un Token único.
+Sistema | Guarda el Hash/Token y la información asociada en la Base de Datos.
+Sistema | Notifica al Personal Administrativo de la finalización de la emisión.
+
+<img width="610" height="515" alt="image" src="https://github.com/user-attachments/assets/67193631-795a-4632-b009-8e4c71a9eb2d" />
+
