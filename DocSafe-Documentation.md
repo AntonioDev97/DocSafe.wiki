@@ -4,7 +4,7 @@ La gestión tradicional de documentos académicos presenta desafíos significati
 
 Actualmente, existe un riesgo de falsificaciones y duplicados que compromete la confiabilidad de la información académica. DocSafe busca modernizar el proceso de gestión documental y garantizar que la información sea fidedigna y accesible para estudiantes, docentes y personal administrativo.
 
-# 2. Objetivos
+# 2. Objetivos
 
 El sistema **DocSafe** persigue los siguientes **objetivos principales**:
 
