@@ -4,6 +4,7 @@ La gestión tradicional de documentos académicos presenta desafíos significati
 
 Actualmente, existe un riesgo de falsificaciones y duplicados que compromete la confiabilidad de la información académica. DocSafe busca modernizar el proceso de gestión documental y garantizar que la información sea fidedigna y accesible para estudiantes, docentes y personal administrativo.
 
+
 # 2. Objetivos
 
 El sistema **DocSafe** persigue los siguientes **objetivos principales**:
@@ -19,3 +20,28 @@ El sistema **DocSafe** persigue los siguientes **objetivos principales**:
 * Reporte de Autenticidad: Generar automáticamente un Reporte de Validación que indique si la boleta es auténtica o inválida, junto con la fecha y hora de verificación.
 
 * Control de Auditoría: Registrar historiales de validación para mantener un control y auditoría de las verificaciones realizadas (RNF-02).
+
+
+# 3. Análisis de Factibilidad
+
+El proyecto presenta una alta factibilidad técnica y operativa, aunque se encuentra sujeto a estrictas restricciones de factibilidad temporal y económica/tecnológica.
+
+Tipo de Factibilidad | Restricción Clave | Origen
+-- | -- | --
+Económica/Tecnológica | El proyecto debe usar exclusivamente tecnologías Open Source o de licencia gratuita, evitando costos elevados en software o infraestructura. | RNF-03
+Temporal | El desarrollo y entrega del proyecto está limitado al plazo establecido por la institución o docente. |  
+Funcional/Operativa | El sistema debe funcionar únicamente con dispositivos que tengan conexión a internet. |  
+Integración | Existe una restricción de acceso a la base de datos central (SIS), lo que requiere una carga de datos masiva/manual en lugar de una integración directa.
+
+## Supuestos (Condiciones Operativas)
+
+Se asume que los usuarios (docentes, personal administrativo y alumnos) tendrán acceso a dispositivos con internet para usar la aplicación.
+
+* Se da por hecho que los usuarios recibirán una capacitación mínima para usar la aplicación correctamente.
+
+* Se asume que la base de datos se mantendrá actualizada y segura.
+
+* Se utilizará una infraestructura con SSL/TLS para la encriptación de las comunicaciones.
+
+
+
