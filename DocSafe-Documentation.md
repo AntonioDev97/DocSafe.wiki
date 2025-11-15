@@ -55,7 +55,7 @@ Los actores principales del sistema son el Personal Administrativo y el Usuario 
 
 * Extiende: `Buscar información` en sistema de datos educativo (si se requiere importar data).
 
-<img width="466" height="286" alt="image" src="https://github.com/user-attachments/assets/fa013c4c-923e-426c-b4ee-480730676a47" />
+<div style="background-color: white;"><img width="566" height="386" alt="image" src="https://github.com/user-attachments/assets/fa013c4c-923e-426c-b4ee-480730676a47" /></div>
 
 
 
