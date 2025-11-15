@@ -68,7 +68,9 @@ Los actores principales del sistema son el Personal Administrativo y el Usuario 
 
 # 5. Diagramas de secuencia
 
-## Secuencia para la Generación de Boletas
+## 5.1. Secuencia para la Generación de Boletas
+
+<img width="810" height="715" alt="image" src="https://github.com/user-attachments/assets/67193631-795a-4632-b009-8e4c71a9eb2d" />
 
 Actor | Acción
 -- | --
@@ -79,6 +81,4 @@ Sistema | Calcula un código Hash para verificar la integridad del documento.
 Sistema | Genera el Código QR incrustando el Hash o un Token único.
 Sistema | Guarda el Hash/Token y la información asociada en la Base de Datos.
 Sistema | Notifica al Personal Administrativo de la finalización de la emisión.
-
-<img width="610" height="515" alt="image" src="https://github.com/user-attachments/assets/67193631-795a-4632-b009-8e4c71a9eb2d" />
 
