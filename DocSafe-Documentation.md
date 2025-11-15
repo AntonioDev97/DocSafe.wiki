@@ -43,5 +43,19 @@ Se asume que los usuarios (docentes, personal administrativo y alumnos) tendrán
 
 * Se utilizará una infraestructura con SSL/TLS para la encriptación de las comunicaciones.
 
+# 4. Diagramas de caso de uso
+
+Los actores principales del sistema son el Personal Administrativo y el Usuario (docentes, alumnos o tutor). El Sistema actúa como actor secundario.
+
+## 4.2. Generación de Boletas con Código QR:
+
+* Actor Primario: `Personal Administrativo`.
+
+* Incluye: `Buscar en base de datos`, `Gestionar boletas`, `Emitir boletas` y `Procesar petición`.
+
+* Extiende: `Buscar información` en sistema de datos educativo (si se requiere importar data).
+
+<img width="466" height="286" alt="image" src="https://github.com/user-attachments/assets/fa013c4c-923e-426c-b4ee-480730676a47" />
+
 
 
