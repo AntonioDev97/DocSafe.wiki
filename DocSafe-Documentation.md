@@ -66,5 +66,5 @@ Los actores principales del sistema son el Personal Administrativo y el Usuario 
 
 <img width="647" height="460" alt="image" src="https://github.com/user-attachments/assets/da6ea662-ca9f-4f32-b6c6-ee7650b5de11" />
 
-
+# 5. Diagramas de secuencia
 
