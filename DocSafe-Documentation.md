@@ -94,5 +94,38 @@ Servicio de Autenticación | Recibe el Token/ID y busca los datos originales en 
 Servicio de Autenticación | Compara el Token/Hash escaneado con el registrado.
 Sistema | Si coincide, registra la verificación exitosa y muestra los datos originales para comparación visual. Si no coincide, registra el intento fallido y muestra una alerta.
 
+# 6. BPM (Business Process Model)
+
+El modelo de procesos de negocio (BPMN) se centra en dos flujos principales: la emisión y la verificación.
+
+## 6.1. Flujo de Generación de Boletas (Emisión)
+
+<img width="850" height="159" alt="image" src="https://github.com/user-attachments/assets/339b3b58-54c1-46b7-b956-08b7f58ba569" />
+
+1. Inicio y Solicitud: El proceso comienza con el evento de inicio ((start)) y el Personal Administrativo inicia la Solicitud de Emisión de la boleta.
+2. Recopilación de Datos: El Sistema de Emisión toma la solicitud e inmediatamente ejecuta la tarea de Buscar y Recopilar Datos necesarios de la Base de Datos.
+3. Seguridad y Hash: Una vez que el Sistema tiene los datos, ejecuta dos tareas críticas:<br>
+• Calcular Hash e Integridad: Se aplica un algoritmo criptográfico (como SHA-256) a los datos oficiales de la boleta para crear una huella digital única.<br>
+• Generar Código QR: Se codifica el hash calculado en un código QR legible.<br>
+4. Persistencia: La tarea Guardar Datos y Hash en BD asegura que tanto los datos de la boleta como el hash de seguridad se almacenen en la Base de Datos. Esto es fundamental, ya que este hash es la referencia para cualquier validación futura.
+5. Generación de Documento: El sistema compila toda la información para la tarea Generar Documento PDF con QR, que adjunta la imagen del código QR al archivo final.
+6. Disponibilidad y Fin: El PDF es enviado a la Unidad de Impresión/Distribución para la tarea Imprimir/Digitalizar y Distribuir. El proceso culmina con el evento final ((Boleta Emitida/Lista)).
+
+
+## 6.2 Flujo de Validación de Boletas
+
+* Inicio: El Usuario Verificador inicia el proceso al Escanea Código QR.
+
+* Actividad: El Dispositivo ejecuta Abre Enlace de Validación en el Portal Web.
+
+* Actividad: El Servicio de Autenticación recibe el ID/Token y realiza la Buscar Hash y Datos Originales en BD.
+
+* Compuerta Exclusiva: ¿Hash Coincide?.
+
+* Ruta Sí: Registra Verificación Exitosa (Log) y Muestra Datos Originales.
+
+* Ruta No: Registra Intento Fallido y Muestra Alerta de Falsificación/Error.
+
+* Fin: El proceso de validación termina.
 
 
