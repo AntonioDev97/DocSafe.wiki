@@ -70,7 +70,7 @@ Los actores principales del sistema son el Personal Administrativo y el Usuario 
 
 ## 5.1. Secuencia para la Generación de Boletas
 
-<img width="810" height="715" alt="image" src="https://github.com/user-attachments/assets/67193631-795a-4632-b009-8e4c71a9eb2d" /><br>
+<img width="610" height="515" alt="image" src="https://github.com/user-attachments/assets/67193631-795a-4632-b009-8e4c71a9eb2d" /><br>
 
 Actor | Acción
 -- | --
@@ -81,4 +81,18 @@ Sistema | Calcula un código Hash para verificar la integridad del documento.
 Sistema | Genera el Código QR incrustando el Hash o un Token único.
 Sistema | Guarda el Hash/Token y la información asociada en la Base de Datos.
 Sistema | Notifica al Personal Administrativo de la finalización de la emisión.
+
+## 5.2. Secuencia para la Validación de Boletas
+
+<img width="622" height="421" alt="image" src="https://github.com/user-attachments/assets/c484d943-55c7-43fa-8fbf-f81d110598f8" /><br>
+
+Actor | Acción
+-- | --
+Usuario | Escanea el Código QR en la boleta impresa o digital con su dispositivo.
+Dispositivo/App | Decodifica el QR (obteniendo el Token/Hash) y abre el enlace de validación en el Portal Web.
+Servicio de Autenticación | Recibe el Token/ID y busca los datos originales en la Base de Datos.
+Servicio de Autenticación | Compara el Token/Hash escaneado con el registrado.
+Sistema | Si coincide, registra la verificación exitosa y muestra los datos originales para comparación visual. Si no coincide, registra el intento fallido y muestra una alerta.
+
+
 
