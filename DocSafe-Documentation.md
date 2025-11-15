@@ -70,7 +70,7 @@ Los actores principales del sistema son el Personal Administrativo y el Usuario 
 
 ## 5.1. Secuencia para la Generación de Boletas
 
-<img width="810" height="715" alt="image" src="https://github.com/user-attachments/assets/67193631-795a-4632-b009-8e4c71a9eb2d" />
+<img width="810" height="715" alt="image" src="https://github.com/user-attachments/assets/67193631-795a-4632-b009-8e4c71a9eb2d" /><br>
 
 Actor | Acción
 -- | --
