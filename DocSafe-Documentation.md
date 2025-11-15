@@ -33,7 +33,7 @@ Temporal | El desarrollo y entrega del proyecto está limitado al plazo estable
 Funcional/Operativa | El sistema debe funcionar únicamente con dispositivos que tengan conexión a internet. |  
 Integración | Existe una restricción de acceso a la base de datos central (SIS), lo que requiere una carga de datos masiva/manual en lugar de una integración directa.
 
-## Supuestos (Condiciones Operativas)
+## 3.1. Supuestos (Condiciones Operativas)
 
 Se asume que los usuarios (docentes, personal administrativo y alumnos) tendrán acceso a dispositivos con internet para usar la aplicación.
 
