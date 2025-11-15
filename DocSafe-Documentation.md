@@ -47,7 +47,7 @@ Se asume que los usuarios (docentes, personal administrativo y alumnos) tendrán
 
 Los actores principales del sistema son el Personal Administrativo y el Usuario (docentes, alumnos o tutor). El Sistema actúa como actor secundario.
 
-## 4.2. Generación de Boletas con Código QR:
+## 4.2. Generación de Boletas con Código QR
 
 * Actor Primario: `Personal Administrativo`.
 
@@ -56,6 +56,15 @@ Los actores principales del sistema son el Personal Administrativo y el Usuario 
 * Extiende: `Buscar información` en sistema de datos educativo (si se requiere importar data).
 
 <img width="666" height="486" alt="image" src="https://github.com/user-attachments/assets/fa013c4c-923e-426c-b4ee-480730676a47" />
+
+
+## 4.3. Validación de Boletas con Código QR
+
+* Actor Primario: Usuario (Personal administrativo, Docentes, Alumnos, Tutor).
+
+* Incluye: `Comparar Hash`, `Registrar verificación`, y `Consultar historial de verificación`.
+
+<img width="647" height="460" alt="image" src="https://github.com/user-attachments/assets/da6ea662-ca9f-4f32-b6c6-ee7650b5de11" />
 
 
 
