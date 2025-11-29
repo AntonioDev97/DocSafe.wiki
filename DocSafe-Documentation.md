@@ -114,18 +114,24 @@ El modelo de procesos de negocio (BPMN) se centra en dos flujos principales: la 
 
 ## 6.2 Flujo de Validación de Boletas
 
-* Inicio: El Usuario Verificador inicia el proceso al Escanea Código QR.
+<img width="850" height="159" alt="image" src="https://github.com/AntonioDev97/DocSafe/blob/main/assets/diagrams/BPM/ValidarBoleta-DBPM.png?raw=true" />
 
-* Actividad: El Dispositivo ejecuta Abre Enlace de Validación en el Portal Web.
+1. Inicio: El Usuario Verificador inicia el proceso al Escanea Código QR.
 
-* Actividad: El Servicio de Autenticación recibe el ID/Token y realiza la Buscar Hash y Datos Originales en BD.
+2. Actividad: El Dispositivo ejecuta Abre Enlace de Validación en el Portal Web.
 
-* Compuerta Exclusiva: ¿Hash Coincide?.
+3. Actividad: El Servicio de Autenticación recibe el ID/Token y realiza la Buscar Hash y Datos Originales en BD.
 
-* Ruta Sí: Registra Verificación Exitosa (Log) y Muestra Datos Originales.
+4. Compuerta Exclusiva: ¿Hash Coincide?.
 
-* Ruta No: Registra Intento Fallido y Muestra Alerta de Falsificación/Error.
+5. Ruta Sí: Registra Verificación Exitosa (Log) y Muestra Datos Originales.
 
-* Fin: El proceso de validación termina.
+6. Ruta No: Registra Intento Fallido y Muestra Alerta de Falsificación/Error.
 
+7. Fin: El proceso de validación termina.
+
+
+# 7. Análisis de tecnologías para desarrollo del Back End
+# 8. Análisis de tecnologías para desarrollo del Front End
+# 9. Análisis de pruebas
 
