@@ -162,6 +162,14 @@ A continuación se presenta el análisis de tecnologías consideradas para el de
 * Seguridad de la información, mediante hashing y cifrado SSL/TLS.
 * Disponibilidad 24/7 para consulta y validación de boletas.
 
+## 7.3. Tecnologías Complementarias Propuestas
+* Base de datos: PostgreSQL
+* ORM: Prisma
+* Generación de PDF: pdfkit o Puppeteer
+* QR Code: qrcode (librería Node.js)
+* Hashing SHA-256: módulo crypto nativo de Node.js
+* Autenticación: NextAuth o JWT
+
 # 8. Análisis de tecnologías para desarrollo del Front End
 # 9. Análisis de pruebas
 
