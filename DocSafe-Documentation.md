@@ -132,6 +132,29 @@ El modelo de procesos de negocio (BPMN) se centra en dos flujos principales: la 
 
 
 # 7. Análisis de tecnologías para desarrollo del Back End
+
+A continuación se presenta el análisis de tecnologías consideradas para el desarrollo del backend del sistema DocSafe, concluyendo en la selección de Next.js como plataforma principal.
+
+## 7.1. Justificación del Uso de Next.js como Backend
+* Framework fullstack moderno que permite integrar frontend y backend en un mismo proyecto, simplificando la arquitectura general.
+* API Routes integradas, permitiendo crear endpoints seguros y escalables sin necesidad de un servidor separado.
+* Corre sobre Node.js, facilitando el uso de librerías para:
+** Generación de PDFs (pdfkit, puppeteer)
+** Generación de códigos QR (qrcode)
+** Hashing criptográfico (crypto)
+** Manejo de archivos (CSV, PDF)
+* Comunicación interna rápida entre interfaz y backend al estar en el mismo entorno de ejecución.
+* Despliegue simplificado mediante plataformas como Vercel, AWS o Docker.
+* Soporte de SSR y SSG para vistas públicas, ideal para la interfaz de validación de boletas vía QR.
+* Escalabilidad serverless, permitiendo manejar cargas de trabajo como generación masiva de boletas.
+* Seguridad incluida, con soporte para:
+** Middleware
+** Validación de sesiones
+** Tokens (JWT)
+** Sanitización de entradas
+* Facilita un desarrollo más rápido, reduciendo tiempos de entrega y costos de mantenimiento.
+
+
 # 8. Análisis de tecnologías para desarrollo del Front End
 # 9. Análisis de pruebas
 
