@@ -220,3 +220,64 @@ El front end del sistema DocSafe debe ofrecer una interfaz clara, accesible y f�
 
 # 9. Análisis de pruebas
 
+El sistema DocSafe requiere garantizar la correcta generación, verificación, integridad y disponibilidad de las boletas académicas emitidas en formato digital con código QR. Para asegurar su funcionamiento adecuado, se establece una estrategia de pruebas integral que cubre funcionalidades críticas, seguridad, desempeño y experiencia del usuario.
+A continuación se detalla el análisis de pruebas aplicable al sistema.
+
+## 9.1. Objetivo del Proceso de Pruebas
+* Verificar que las funcionalidades principales (generación de boletas, códigos QR y validación) operen conforme a los requerimientos.
+* Detectar errores antes del despliegue y garantizar la estabilidad del sistema en producción.
+* Asegurar la integridad de documentos emitidos mediante hashing y validaciones.
+* Confirmar la compatibilidad del sistema con las plataformas utilizadas por los usuarios finales.
+* Garantizar una experiencia de usuario fluida, clara y sin errores.
+
+## 9.2. Tipos de Pruebas a Realizar
+
+### 9.2.1 Pruebas Funcionales
+Evalúan el cumplimiento de los requerimientos funcionales del sistema.
+* Generación de boletas en PDF.
+* Inclusión correcta del código QR.
+* Validación del QR y coincidencia del hash.
+* Carga y procesamiento de archivos CSV.
+* Visualización correcta de la boleta digital.
+* Flujo completo de generación–validación.
+
+### 9.2.2 Pruebas de Integración
+Permiten verificar la comunicación entre módulos:
+* Integración entre interfaz (Front End) y API (Back End).
+* Integración entre Next.js y la base de datos.
+* Integración entre PDF generator y módulo de QR.
+* Enlace QR → página de validación → base de datos.
+
+### 9.2.3 Pruebas de Seguridad
+* Aseguran la protección de datos sensibles:
+* Validación de hash de integridad.
+* Pruebas contra manipulación del PDF.
+* Pruebas de acceso no autorizado.
+* Validación de tokens y sesiones.
+* Sanitización de entradas en formularios.
+
+### 9.2.4 Pruebas de Usabilidad
+Garantizan que los usuarios puedan operar el sistema sin dificultades:
+* Claridad de los formularios.
+* Lectura y navegación intuitiva.
+* Accesibilidad desde dispositivos móviles.
+* Fluidez en la validación mediante QR.
+
+### 9.2.5 Pruebas de Rendimiento
+Evalúan la eficiencia del sistema bajo carga:
+* Generación masiva de boletas (prueba de estrés).
+* Tiempo de validación del QR.
+* Tiempo de respuesta de la base de datos.
+* Renderizado del PDF en navegador.
+
+### 9.2.6 Pruebas de Compatibilidad
+Verifican el funcionamiento en diferentes ambientes:
+* Navegadores: Chrome, Firefox, Edge, Safari.
+* Dispositivos móviles: Android y iOS.
+* Resoluciones de pantalla.
+* Versiones actualizadas del navegador.
+
+### 9.2.7 Pruebas de Regresión
+* Aseguran que nuevas funciones no rompan lo funcional:
+* Repetición de escenarios clave después de cambios.
+* Confirmación de integridad del flujo principal.
