@@ -305,3 +305,11 @@ Verifican el funcionamiento en diferentes ambientes:
 * Las pruebas cubrirán aspectos funcionales, de seguridad, rendimiento, usabilidad e integración.
 * Se adoptará un enfoque mixto entre pruebas automatizadas y pruebas manuales para asegurar confiabilidad y calidad.
 * La correcta ejecución del plan de pruebas garantiza un producto estable, seguro y confiable para instituciones educativas y usuarios finales.
+
+
+# 10. Diseño - Wareframes y Mokeups
+
+Los wireframes y mockups desarrollados para el proyecto DocSafe representan la estructura visual preliminar del sistema, permitiendo comprender el funcionamiento general de la interfaz antes de su implementación final. Estos artefactos fueron diseñados con el objetivo de traducir los requerimientos funcionales en pantallas claras, usables y alineadas con los flujos principales del sistema: carga de datos, generación de boletas, validación mediante código QR y gestión administrativa.
+
+Podran ser consultados y visualizados en la siguiente liga:
+https://github.com/AntonioDev97/DocSafe/tree/main/assets/wareframes
