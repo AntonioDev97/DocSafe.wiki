@@ -171,5 +171,52 @@ A continuación se presenta el análisis de tecnologías consideradas para el de
 * Autenticación: NextAuth o JWT
 
 # 8. Análisis de tecnologías para desarrollo del Front End
+
+El front end del sistema DocSafe debe ofrecer una interfaz clara, accesible y fácil de usar tanto para personal administrativo como para usuarios finales que consultan boletas mediante código QR. A continuación, se presenta el análisis de tecnologías, concluyendo en la utilización de Next.js + React como la mejor opción para el desarrollo de la interfaz.
+
+## 8.1. Justificación del Uso de Next.js + React para el Front End
+* Framework moderno y completo, basado en React, que permite desarrollar interfaces dinámicas, rápidas y responsivas.
+* Server Side Rendering (SSR) y Static Site Generation (SSG), útiles para:
+  * Cargar rápidamente la página pública de validación de boletas.
+  * Mejorar SEO en caso de consultas públicas.
+* Rendimiento optimizado mediante tecnología híbrida (SSR/SSG) propia de Next.js.
+* Componentización y reutilización, permitiendo crear módulos UI estandarizados para formularios, validaciones y vistas de boletas.
+* Facilidad de integración con APIs internas del propio proyecto (API Routes).
+* Experiencia de usuario moderna, gracias a las capacidades de React para:
+  * Manejo de estados
+  * Interacciones dinámicas
+  * Navegación sin recargas de página
+* Amplio ecosistema de librerías UI compatibles (TailwindCSS, Material UI, ShadCN UI, Chakra UI).
+* Compatibilidad total con dispositivos móviles, lo cual es esencial para usuarios que escanean boletas desde sus teléfonos.
+
+## 8.2. Requerimientos UI del Proyecto Cubiertos por Next.js / React
+* Pantalla de carga de datos CSV con vista previa dinámica.
+* Interfaces de generación de boletas con formularios interactivos.
+* Visualización de notificaciones y estados del sistema (boletas generadas, errores, validaciones).
+* Página pública de validación de boletas, que requiere:
+  * Velocidad
+  * Acceso inmediato después del escaneo del QR
+  * Buena experiencia en móviles
+* Visualizador de boletas digitales (PDF Viewer) integrado en el navegador.
+* Flujos administrativos GUI, incluyendo:
+  * Historial de generación
+  * Panel de control (dashboard)
+  * Configuración básica
+
+## 8.3. Tecnologías Complementarias Propuestas
+* TailwindCSS
+  * Para una construcción rápida de interfaces modernas y responsivas.
+* ShadCN UI
+  * Componentes listos para dashboards y formularios administrativos.
+* React Hook Form
+  * Manejo eficiente de formularios y validaciones.
+* Recharts o Chart.js
+  * Para visualización gráfica de estadísticas (opcional).
+* Next/Image y optimizaciones automáticas
+  * Mejora de tiempos de carga y performance.
+* PDF Viewer JS
+  *Para mostrar boletas directamente en el navegador.
+
+
 # 9. Análisis de pruebas
 
