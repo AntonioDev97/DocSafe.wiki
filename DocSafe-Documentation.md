@@ -154,6 +154,13 @@ A continuación se presenta el análisis de tecnologías consideradas para el de
   * Sanitización de entradas
 * Facilita un desarrollo más rápido, reduciendo tiempos de entrega y costos de mantenimiento.
 
+## 7.2. Requerimientos del Proyecto Cubiertos por Next.js
+* Generación de boletas en PDF mediante librerías compatibles con Node.
+* Creación de códigos QR únicos para cada boleta emitida.
+* Validación de documentos mediante lectura del QR y verificación del hash en la base de datos.
+* Carga masiva de datos desde archivos CSV o una base de datos institucional.
+* Seguridad de la información, mediante hashing y cifrado SSL/TLS.
+* Disponibilidad 24/7 para consulta y validación de boletas.
 
 # 8. Análisis de tecnologías para desarrollo del Front End
 # 9. Análisis de pruebas
