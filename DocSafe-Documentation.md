@@ -281,3 +281,27 @@ Verifican el funcionamiento en diferentes ambientes:
 * Aseguran que nuevas funciones no rompan lo funcional:
 * Repetición de escenarios clave después de cambios.
 * Confirmación de integridad del flujo principal.
+
+## 9.3. Herramientas Sugeridas para las Pruebas
+* Jest → pruebas unitarias en JavaScript/Next.js.
+* Playwright / Cypress → pruebas end-to-end y de navegador.
+* Postman → pruebas manuales y automatizadas de API.
+* Lighthouse → pruebas de rendimiento y accesibilidad.
+* OWASP ZAP → análisis básico de seguridad.
+* PDF parsers → verificación de contenido en documentos generados.
+
+## 9.4. Criterios de Aceptación para Pruebas
+* 100% de los casos de uso críticos deben pasar sin errores.
+* El sistema debe generar boletas en PDF sin datos corruptos ni QR inválidos.
+* El código QR debe redirigir correctamente al sitio de validación.
+* La validación debe coincidir con el hash almacenado en base de datos.
+* El tiempo de generación individual no debe exceder 2 segundos.
+* El tiempo de validación no debe exceder 1 segundo.
+* El sistema debe soportar la generación masiva sin fallos.
+* Todas las interfaces deben ser usables en dispositivos móviles.
+
+## 9.5. Conclusión del Análisis
+* El sistema DocSafe requiere un proceso de pruebas riguroso debido a la naturaleza oficial de las boletas académicas.
+* Las pruebas cubrirán aspectos funcionales, de seguridad, rendimiento, usabilidad e integración.
+* Se adoptará un enfoque mixto entre pruebas automatizadas y pruebas manuales para asegurar confiabilidad y calidad.
+* La correcta ejecución del plan de pruebas garantiza un producto estable, seguro y confiable para instituciones educativas y usuarios finales.
